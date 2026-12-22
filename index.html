@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meridian - open sea</title>
+<link rel="icon" href="data:,">
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#000}
+  canvas{width:100vw!important;height:100vh!important;display:block;object-fit:contain}
+  #meter{position:fixed;left:12px;top:10px;color:#cfd8dc;font:12px system-ui,sans-serif;text-shadow:0 1px 3px #000}
+  #status{position:fixed;left:16px;bottom:14px;color:#fff;font:13px system-ui,sans-serif;text-shadow:0 1px 3px #000}
+</style>
+<script type="importmap">
+{ "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="meter"></div>
+<div id="status"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
