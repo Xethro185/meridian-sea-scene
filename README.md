@@ -1,5 +1,7 @@
 ﻿# Meridian: open-sea scene in three.js
 
+[![Meridian: a fishing boat on the open sea, with an island behind it](docs/preview.jpg)](https://github.com/Xethro185/meridian-sea-scene/releases/latest)
+
 Run `start.bat`, or `npm install && node serve.mjs` and open http://localhost:5173.
 Needs a desktop GPU with WebGL2. three.js is the only dependency.
 
